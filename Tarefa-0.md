@@ -10,4 +10,4 @@ Na cabeceira do _.html_ temos que chamar ós outros ficheiros, polo que cómpre 
 <link rel="stylesheet" href="estilazo.css">
 <script type="text/javascript" src="escripito.js"></script>
 ```
-No repositorio tes [unha pequena  plantilla aquí](https://github.com/irocho/exerciciosJavascript/tree/master/ex)
+No repositorio tes [unha pequena  plantilla aquí](https://github.com/irocho/exerciciosJavascript/tree/master/exemplojs)
